@@ -23,11 +23,11 @@ const SIGNATORIES = [
     signatureAlt: 'Signature of Dr. Shanthala B',
   },
   {
-    name: 'Prof. bhagyalakshmi.R',
+    name: 'Prof. Bhagyalakshmi.R',
     role: 'chief guest',
     italicRole: false,
     signatureSrc: '/assets/sig-bhagyalakshmi.png',
-    signatureAlt: 'Signature of Prof. bhagyalakshmi.R',
+    signatureAlt: 'Signature of Prof. Bhagyalakshmi.R',
   },
   {
     name: 'Dr. Neelappa',
@@ -365,11 +365,11 @@ const Certificate = forwardRef(function Certificate({ fullName, usn }, ref) {
             {/* Solid Teal Banner Bar (inspired by PHOTO-2026-12-04-17-59-36.jpg) & Calligraphy Title (IMG_0017.JPG) */}
             <div className="mt-2 flex flex-col items-center text-center">
               <div
-                className="inline-block rounded-sm bg-[#136f6c] px-10 py-2"
+                className="inline-block rounded-sm bg-[#136f6c] px-7 py-2"
                 style={{ boxShadow: '0 1px 2px rgba(0, 0, 0, 0.06)' }}
               >
-                <span className="block font-sans text-[17.5px] font-medium leading-[1.2] tracking-[0.06em] text-[#ffffff]">
-                  RTL Modeling and Verification Program
+                <span className="block whitespace-nowrap font-sans text-[15.5px] font-medium leading-[1.2] tracking-[0.04em] text-[#ffffff]">
+                  RTL Modeling and Verification Program Of Digital Systems Using Verilog HDL
                 </span>
               </div>
 
