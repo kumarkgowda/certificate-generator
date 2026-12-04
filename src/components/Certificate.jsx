@@ -24,7 +24,7 @@ const SIGNATORIES = [
   },
   {
     name: 'Prof. Bhagyalakshmi.R',
-    role: 'chief guest',
+    role: 'Chief Guest',
     italicRole: false,
     signatureSrc: '/assets/sig-bhagyalakshmi.png',
     signatureAlt: 'Signature of Prof. Bhagyalakshmi.R',
